@@ -17,7 +17,7 @@ buttons.forEach(button => {
       }
     } else {
       currentInput += value;
-    }
+    }  
 
     display.value = currentInput;
   });

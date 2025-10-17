@@ -40,7 +40,7 @@ header {
   transition: color 0.3s ease;
 }
 .nav-links a:hover {
-  color: #38bdf8;
+  color: #38bdf8;   
 }
 
 .hero {
